@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://isha-ladies-salon.vercel.app/sitemap.xml
